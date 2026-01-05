@@ -1,6 +1,6 @@
-# Full Stack Minecraft Plugin Developer & Server Infrastructure Specialist
+# Metloub's Portfolio
 
-Experienced Minecraft server developer with a proven track record of designing and implementing complex Java-based plugins and server infrastructure systems. Specializing in custom game mechanics, player progression systems, and server optimization. Currently building **PridenMC**, a multi-server network featuring innovative game modes and player engagement systems.
+Hi there! I’m a seasoned Minecraft server developer with a solid history of creating and setting up intricate Java-based plugins and server infrastructure. My expertise lies in developing custom game mechanics, player progression systems, and optimizing servers. Right now, I’m working on **PridenMC**, a multi-server network that showcases unique game modes and engaging player systems.
 
 - **Location:** Morocco
 - **Contact:** Available for freelance work and custom plugin development
